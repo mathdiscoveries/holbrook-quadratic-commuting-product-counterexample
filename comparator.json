@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "HolbrookQuadraticCounterexample.not_holbrook_commuting_product_quadratic",
+    "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic",
+    "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds",
+    "HolbrookQuadraticCounterexample.holbrook_quadratic_fails_for_all_dim_ge_four"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

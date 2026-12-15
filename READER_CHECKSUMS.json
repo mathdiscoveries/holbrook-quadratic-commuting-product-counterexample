@@ -1,0 +1,54 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "392ec6049f772d2809bc75a4366462651407a6f25125a6738b95859ea47bed44",
+      "source_lines": 60,
+      "reader_sha256": "76412cd32cb33fed5039edf90d2d7492d66eff5a59924a460461c4b1ab1b2d33",
+      "reader_lines": 95,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "e4a018faf53071373c37a7c9bf65791799a7ecbd82c5951acea32ba60f2b064b",
+      "source_lines": 11,
+      "reader_sha256": "d125aceda9d17474c9b9de8b271f46169b5e229e91e62830b1ccd7698a107643",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "HolbrookQuadraticCounterexample/fidelity.json",
+      "source_sha256": "64504741f08700212e6737eef9f2682fb182a949eef1cf8b1b76023cb706f053",
+      "source_lines": 197,
+      "reader_sha256": "f97ad01e7429e6c67b8a362bee652dce221c9ebc47de8912f1bb22ff974b544b",
+      "reader_lines": 157,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "HolbrookQuadraticCounterexample/receipt.json",
+      "source_sha256": "49f7b33b58d222ab5dfae0b8d1308a8f30a18968fa94da4e4a7a2fc39750fb46",
+      "source_lines": 729,
+      "reader_sha256": "3855edb38821d31d7aa7525c48513ba40e03f3e503b5572763d0d4b18cc09f99",
+      "reader_lines": 613,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "27290f373cfc51f96773d4f79771677b41ff41c7058c4083733a688cd81f35a9",
+      "source_lines": 60,
+      "reader_sha256": "388188d9b4ec13195eabc32f62909978f689fa75ebd7471b19c0002d2b50fccf",
+      "reader_lines": 62,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "c87dceba74f3668dd6065aba828dcf616d4346915fdd44c565fff3a320817e52",
+      "source_lines": 247,
+      "reader_sha256": "ace019ac83195054ad8d15ffae07eb2a6185fa3e540f6f3c9f388d7f3a229bb1",
+      "reader_lines": 247,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

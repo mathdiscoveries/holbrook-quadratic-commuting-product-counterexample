@@ -1,0 +1,157 @@
+{
+  "schema_version": 2,
+  "target": "HolbrookQuadraticCounterexample",
+  "spec_module": "Challenge",
+  "sources_sha256": "532b129436a3365c0f306950f7f55f693fabfeb58636234ec25b8cb4c60da099",
+  "verdict": "PASS",
+  "scope": {
+    "claims_total": 4,
+    "claims_exact_in_lean": 4,
+    "claims_external_compute_scale": 0,
+    "lean_files": 7,
+    "sanity_public_theorems": 14,
+    "summary": "All four statements match the ledger exactly. Seven files is the supplied package count. Five Lean files were in the automated assessment. No kernel or comparator result is inferred.",
+    "axiom_reports": 10,
+    "note": "axiom_reports counts standalone #print axioms queries in Verify.lean, not all public library declarations."
+  },
+  "external_hypotheses": [],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "informal_statement": "Refutation of Holbrook's commuting-product numerical radius inequality for quadratic operators (Gau & Wu 2014, Section 4, p. 364): it is NOT the case that for all positive integers `n > 0`, all `n × n` complex matrices `A, B`, and all `l₁, l₂ ∈ ℂ`, if `A * B = B * A` and `IsQuadratic A l₁ l₂`, then `numRadius (A * B) ≤ opNorm A * numRadius B`.",
+      "lean_theorem": "HolbrookQuadraticCounterexample.not_holbrook_commuting_product_quadratic",
+      "lean_statement_sha256": "8c884fc9a1c5d6a03588ae1126e8ab8b7ff34475b09d4eeb05b6db16b1259ca3",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C02",
+      "informal_statement": "The explicit `4 × 4` integer matrix pair `(witnessA, witnessB)` satisfies all six certified properties simultaneously: `witnessA * witnessB = witnessB * witnessA`, `IsQuadratic witnessA 20 20` (i.e., `(witnessA - 20 I₄)² = 0`), `opNorm witnessA = 25`, `numRadius witnessB ≤ 11`, `1926 / 7 ≤ numRadius (witnessA * witnessB)`, and `opNorm witnessA * numRadius witnessB < numRadius (witnessA * witnessB)`.",
+      "lean_theorem": "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic",
+      "lean_statement_sha256": "037976968f3bc1e453f2f2c504b903ea312c8796db97a25457a84e3c3dd94d64",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C03",
+      "informal_statement": "There exist `n > 0`, commuting `n × n` complex matrices `A, B`, and `l₁, l₂ ∈ ℂ` such that `A * B = B * A`, `IsQuadratic A l₁ l₂`, `0 < opNorm A`, `0 < numRadius B`, and `(1926 / 1925) * (opNorm A * numRadius B) ≤ numRadius (A * B)` (establishing a certified commuting quadratic product ratio strictly above `1`, at least `1926 / 1925 ≈ 1.000519`).",
+      "lean_theorem": "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds",
+      "lean_statement_sha256": "778da7f6a66e944b480ced9401340b0810f0caf02d9ec38fcb867eb12ac800c4",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    },
+    {
+      "claim_id": "C04",
+      "informal_statement": "For every natural number `n ≥ 4`, there exist commuting `n × n` complex matrices `A, B` and `l₁, l₂ ∈ ℂ` such that `A * B = B * A`, `IsQuadratic A l₁ l₂`, and `opNorm A * numRadius B < numRadius (A * B)` (proved by direct-sum embedding `witnessA ⊕ 20 I_{n-4}`, `witnessB ⊕ 0_{n-4}`).",
+      "lean_theorem": "HolbrookQuadraticCounterexample.holbrook_quadratic_fails_for_all_dim_ge_four",
+      "lean_statement_sha256": "d8b12e893787e74a2bf4541ed1fe0b8e2e2c1805f0b66d55dc8e65f82ebc3b86",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "HolbrookQuadraticCounterexample.Sanity.holbrook_quadratic_fails_for_all_dim_ge_four_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "role": "main"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "division_operator",
+      "declaration": "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds",
+      "justification": "Real division by 1925 > 0 gives a factor strictly above one. Both norm and radius are separately positive, so the equivalent ratio is defined."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "HolbrookQuadraticCounterexample.numRadius",
+      "justification": "For n > 0 a coordinate vector exists and the continuous modulus of the quadratic form is bounded on the compact unit sphere. The empty sphere at zero is excluded by all four claims."
+    },
+    {
+      "kind": "junk_value_api",
+      "declaration": "HolbrookQuadraticCounterexample.opNorm",
+      "justification": "Real.sqrt receives only sums of squared moduli. For n > 0 the continuous image of the compact unit sphere is bounded and contains the value at a coordinate vector. No theorem uses the empty sphere at zero."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic",
+      "justification": "The explicit real numerator fixes division in ℝ and 7 is positive. The exact quotient is 275 + 1/7."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "HolbrookQuadraticCounterexample.IsQuadratic",
+      "justification": "Challenge.lean lines 37–39 type A and both identity matrices as Matrix (Fin n) (Fin n) ℂ. Each complex scalar multiple of the identity has that same matrix type. Both differences therefore use entrywise complex subtraction. The natural number n only indexes the dimension, so no truncation occurs."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "HolbrookQuadraticCounterexample.IsQuadratic",
+      "discipline": "pure-math",
+      "canonical_reference": "Complex quadratic annihilating polynomial (the informal claim ledger §1)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The two scalar shifts multiply to zero. Repeated roots are allowed and complex monic quadratics split."
+    },
+    {
+      "decl": "HolbrookQuadraticCounterexample.IsUnitVec",
+      "discipline": "pure-math",
+      "canonical_reference": "Euclidean unit sphere in ℂⁿ (the informal claim ledger §1)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The real sum of squared coordinate moduli equals one. There is no empty unit vector."
+    },
+    {
+      "decl": "HolbrookQuadraticCounterexample.numRadius",
+      "discipline": "pure-math",
+      "canonical_reference": "Numerical radius sup |x*Xx| on the complex unit sphere (the informal claim ledger §1)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "Pointwise conjugation enters once before the dot product. Modulus applies to the full scalar."
+    },
+    {
+      "decl": "HolbrookQuadraticCounterexample.opNorm",
+      "discipline": "pure-math",
+      "canonical_reference": "Induced Euclidean matrix norm (the informal claim ledger §1)",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "The square root of the sum of squared output moduli is the Euclidean length of Xx."
+    },
+    {
+      "decl": "HolbrookQuadraticCounterexample.witnessA",
+      "discipline": "pure-math",
+      "canonical_reference": "Explicit witnessA rows in the informal claim ledger §1",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "All sixteen entries agree with 20I plus 9 times the upper Jordan shift tensored with I₂."
+    },
+    {
+      "decl": "HolbrookQuadraticCounterexample.witnessB",
+      "discipline": "pure-math",
+      "canonical_reference": "Explicit witnessB rows in the informal claim ledger §1",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "fidelity": "exact",
+      "notes": "All sixteen signed entries agree, including the repeated diagonal blocks and zero lower block."
+    }
+  ]
+}

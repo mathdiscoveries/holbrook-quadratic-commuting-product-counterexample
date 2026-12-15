@@ -1,0 +1,18 @@
+'HolbrookQuadraticCounterexample.IsUnitVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HolbrookQuadraticCounterexample.numRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HolbrookQuadraticCounterexample.opNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HolbrookQuadraticCounterexample.IsQuadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HolbrookQuadraticCounterexample.witnessA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HolbrookQuadraticCounterexample.witnessB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HolbrookQuadraticCounterexample.not_holbrook_commuting_product_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HolbrookQuadraticCounterexample.holbrook_quadratic_fails_for_all_dim_ge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

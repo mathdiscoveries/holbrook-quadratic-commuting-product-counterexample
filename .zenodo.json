@@ -1,0 +1,95 @@
+{
+  "upload_type": "software",
+  "title": "Counterexample to Holbrook's Commuting-Product Inequality for Quadratic Operators",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "description": "Standalone pure-kernel Lean 4 + Mathlib formalization refuting the open question of H.-L. Gau and P. Y. Wu (Bull. Inst. Math. Acad. Sin. (N.S.) 9 (2014), no. 3, p. 364) asking whether w(AB) <= ||A|| w(B) holds whenever A is a quadratic operator and B commutes with A. An explicit commuting 4 x 4 integer matrix pair (A, B) with (A - 20 I_4)^2 = 0 satisfies ||A|| = 25, w(B) <= 11 (certified by an exact rational 8 x 8 Ando dilation LDL^T factorization), and w(AB) >= 1926/7 > 275 = ||A|| * 11, giving w(AB) / (||A|| w(B)) >= 1926/1925 > 1. Direct-sum embedding extends the counterexample to every finite dimension n >= 4. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "operator theory",
+    "numerical radius",
+    "numerical range",
+    "quadratic operator",
+    "Holbrook inequality",
+    "Palomar Registry"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/holbrook-quadratic-commuting-product-counterexample",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://www.math.sinica.edu.tw/bulletins/20143/2014303.pdf",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/9781108782296",
+      "relation": "references",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-3-0346-0158-0_14",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.7153/oam-2025-19-06",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25161298",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2603.03962",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1515/crll.1969.237.166",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/s0002-9939-1976-0405132-6",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1307/mmj/1029003752",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1307/mmj/1029003753",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1216/rmjm/1181071625",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.7153/oam-02-08",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.laa.2007.11.017",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

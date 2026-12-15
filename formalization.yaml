@@ -1,0 +1,247 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Counterexample to Holbrook's Commuting-Product Inequality for Quadratic Operators"
+  description: >-
+    This Lean 4 + Mathlib formalization proves 4 theorems unconditionally in pure
+    kernel refuting the open question of H.-L. Gau and P. Y. Wu (Bull. Inst. Math.
+    Acad. Sin. (N.S.) 9 (2014), no. 3, p. 364): whether w(AB) <= ||A|| w(B) holds
+    for every quadratic operator A and every operator B commuting with A. Using an
+    explicit commuting 4 x 4 integer matrix pair (witnessA, witnessB) with
+    (witnessA - 20 I)^2 = 0, the package certifies ||witnessA|| = 25,
+    w(witnessB) <= 11 via an exact rational 8 x 8 Ando dilation LDL^T factorization,
+    and w(witnessA * witnessB) >= 1926/7 > 275, yielding ratio
+    w(AB)/(||A|| w(B)) >= 1926/1925 > 1 and refuting the inequality for every
+    dimension n >= 4 by direct-sum embedding.
+    https://mathdiscoveries.org/results/holbrook-quadratic-commuting-product-counterexample
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.FA", "math.SP"]
+  msc2020: ["47A12", "15A60", "47A30"]
+
+sources:
+  - title: "Counterexample to Holbrook's Commuting-Product Inequality for Quadratic Operators"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/holbrook-quadratic-commuting-product-counterexample"
+    type: paper
+    location: "https://mathdiscoveries.org/results/holbrook-quadratic-commuting-product-counterexample"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion catalog record (https://mathdiscoveries.org/results/holbrook-quadratic-commuting-product-counterexample). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Multiplicative properties of the numerical radius in operator theory"
+    authors:
+      - "John A. R. Holbrook"
+    id: "doi:10.1515/crll.1969.237.166"
+    type: paper
+    location: "https://doi.org/10.1515/crll.1969.237.166"
+    relationship: background
+    author_endorsement: n/a
+    note: "J. Reine Angew. Math. 237 (1969), 166-174, Zbl 0176.43502. Posed the commuting-product conjecture, proved sharp bounds 4 (general) and 2 (commuting), and settled doubly commuting / normal pairs (verified via Gau and Wu 2014, pp. 361-362)."
+  - title: "Structure of operators with numerical radius one"
+    authors:
+      - "Tsuyoshi Ando"
+    id: "ando1973"
+    type: paper
+    location: "Acta Sci. Math. (Szeged) 34 (1973), 11-15"
+    relationship: background
+    author_endorsement: n/a
+    note: "Acta Sci. Math. (Szeged) 34 (1973), 11-15. Classical Hermitian block-dilation characterization of w(B) <= r; the sufficiency direction is proved directly in Main.lean (metadata checked)."
+  - title: "Operator radii of commuting products"
+    authors:
+      - "Kazuyoshi Okubo"
+      - "Tsuyoshi Ando"
+    id: "doi:10.1090/s0002-9939-1976-0405132-6"
+    type: paper
+    location: "https://doi.org/10.1090/s0002-9939-1976-0405132-6"
+    relationship: background
+    author_endorsement: n/a
+    note: "Proc. Amer. Math. Soc. 56 (1976), 203-210. Records Crabb's general commuting upper bound sqrt(2 + 2 sqrt(3))/2 < 1.1688 (verified via Gau and Wu 2014, Theorem 4.3, p. 362)."
+  - title: "The numerical radius of a commuting product"
+    authors:
+      - "Vladimír Müller"
+    id: "doi:10.1307/mmj/1029003752"
+    type: paper
+    location: "https://doi.org/10.1307/mmj/1029003752"
+    relationship: background
+    author_endorsement: n/a
+    note: "Michigan Math. J. 35 (1988), 255-260, Zbl 0692.47004. First counterexample refuting w(AB) <= ||A|| w(B) for general commuting operators (12-dimensional, c > 1.01; verified via Gau and Wu 2014, p. 362)."
+  - title: "Numerical radii of zero-one matrices"
+    authors:
+      - "Kenneth R. Davidson"
+      - "John A. R. Holbrook"
+    id: "doi:10.1307/mmj/1029003753"
+    type: paper
+    location: "https://doi.org/10.1307/mmj/1029003753"
+    relationship: background
+    author_endorsement: n/a
+    note: "Michigan Math. J. 35 (1988), 261-267, Zbl 0692.47005. Elementary 9x9 zero-one matrix counterexample giving c >= 1/cos(pi/10) approx 1.0514, plus cubic nilpotent failure of w(AB) <= w(A)||B|| (verified via Gau and Wu 2014, Example 4.4 and p. 364)."
+  - title: "Inequalities of von Neumann type for small matrices"
+    authors:
+      - "John A. R. Holbrook"
+    id: "holbrook1992"
+    type: paper
+    location: "Function Spaces, Marcel Dekker, New York (1992), 189-193"
+    relationship: background
+    author_endorsement: n/a
+    note: "Function Spaces (K. Jarosz, ed.), Marcel Dekker (1992), 189-193. Proves w(AB) <= w(A) w(B) <= ||A|| w(B) for all commuting 2x2 matrices (verified via Gau and Wu 2014, Theorem 4.5, p. 363)."
+  - title: "Rango numérico de productos commutativos"
+    authors:
+      - "D. K. M. Rao"
+    id: "zbl:0813.47007"
+    type: paper
+    location: "Rev. Colombiana Mat. 27 (1993), 231-233"
+    relationship: background
+    author_endorsement: n/a
+    note: "Rev. Colombiana Mat. 27 (1993), 231-233, Zbl 0813.47007 (title and year as printed in Gau and Wu 2014, reference 32; Gau, Huang, and Wu 2008, reference 6, print \"Rango numerico de operadores commutativos\", 1994). Primary text unread. Proves w(AB) <= ||A|| w(B) for A^2 = aI (a scalar) and B commuting with A, which includes the centered two-root quadratic case; verified via Gau and Wu 2014, Theorem 4.8, p. 364, and Gau, Huang, and Wu 2008, Remark (3), p. 140."
+  - title: "Matricial ranges of quadratic operators"
+    authors:
+      - "Shu-Hsien Tso"
+      - "Pei Yuan Wu"
+    id: "doi:10.1216/rmjm/1181071625"
+    type: paper
+    location: "https://doi.org/10.1216/rmjm/1181071625"
+    relationship: background
+    author_endorsement: n/a
+    note: "Rocky Mountain J. Math. 29 (1999), no. 3, 1139-1152. Unitary canonical model for quadratic operators (verified via Gau, Huang, and Wu 2008, Proposition 1(b), p. 138)."
+  - title: "Numerical radius inequalities for square-zero and idempotent operators"
+    authors:
+      - "Hwa-Long Gau"
+      - "Chin-Ying Huang"
+      - "Pei Yuan Wu"
+    id: "doi:10.7153/oam-02-08"
+    type: paper
+    location: "https://doi.org/10.7153/oam-02-08"
+    relationship: background
+    author_endorsement: n/a
+    note: "Operators and Matrices 2 (2008), no. 1, 137-141. Open-access PDF read in full: poses the quadratic-operator open question on p. 137 and proves w(AB) <= min{w(A)||B||, ||A||w(B)} for A^2 = 0 (Proposition 2) and A^2 = A (Theorem 3)."
+  - title: "Numerical radius inequality for C_0 contractions"
+    authors:
+      - "Pei Yuan Wu"
+      - "Hwa-Long Gau"
+      - "Ming-Cheng Tsai"
+    id: "doi:10.1016/j.laa.2007.11.017"
+    type: paper
+    location: "https://doi.org/10.1016/j.laa.2007.11.017"
+    relationship: background
+    author_endorsement: n/a
+    note: "Linear Algebra Appl. 430 (2009), no. 5-6, 1509-1516, Zbl 1157.47005. Proves w(AB) <= w(A)||B|| for every quadratic operator A and commuting B (verified via Gau and Wu 2014, Theorem 4.7, p. 364, and Gau, Huang, and Wu 2008, p. 137)."
+  - title: "Excursions in numerical ranges"
+    authors:
+      - "Hwa-Long Gau"
+      - "Pei Yuan Wu"
+    id: "https://www.math.sinica.edu.tw/bulletins/20143/2014303.pdf"
+    type: paper
+    location: "https://www.math.sinica.edu.tw/bulletins/20143/2014303.pdf"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Bull. Inst. Math. Acad. Sin. (N.S.) 9 (2014), no. 3, 351-370, Zbl 1302.15026. Section 4 surveys Holbrook's conjecture and explicitly reiterates on p. 364 the open question whether w(AB) <= ||A||w(B) holds for A quadratic and B commuting with A (full open-access publisher PDF read directly)."
+  - title: "Numerical Ranges of Hilbert Space Operators"
+    authors:
+      - "Pei Yuan Wu"
+      - "Hwa-Long Gau"
+    id: "doi:10.1017/9781108782296"
+    type: book
+    location: "https://doi.org/10.1017/9781108782296"
+    relationship: background
+    author_endorsement: n/a
+    note: "Cambridge University Press, 2021, Zbl 1506.47002. Contextual monograph on numerical ranges (print/paywalled; metadata and zbMATH entry checked, full text unread)."
+  - title: "Theory vs. Experiment: Multiplicative Inequalities for the Numerical Radius of Commuting Matrices"
+    authors:
+      - "John A. R. Holbrook"
+      - "Jean-Pierre Schoch"
+    id: "doi:10.1007/978-3-0346-0158-0_14"
+    type: paper
+    location: "https://doi.org/10.1007/978-3-0346-0158-0_14"
+    relationship: background
+    author_endorsement: n/a
+    note: "Operator Theory: Advances and Applications, Birkhäuser, 2010. Contextual survey of Holbrook's commuting-product numerical radius conjecture (paywalled; metadata checked, full text unread)."
+  - title: "Operator radii of commuting products"
+    authors:
+      - "Amit Kumar"
+      - "Khole Timothy Poumai"
+      - "S. K. Kaushik"
+    id: "doi:10.7153/oam-2025-19-06"
+    type: paper
+    location: "https://doi.org/10.7153/oam-2025-19-06"
+    relationship: background
+    author_endorsement: n/a
+    note: "Operators and Matrices 19 (2025), no. 1, 85-100. General commuting operator-radius upper constants without quadratic restriction (open-access PDF checked)."
+  - title: "The Exact Commuting Numerical Radius Constant Is sqrt(5)/2"
+    authors:
+      - "Lluís Eriksson"
+    id: "doi:10.5281/zenodo.25161298"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25161298"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Zenodo preprint (2026-12-13). Studies the unrestricted commuting constant sqrt(5)/2 via non-quadratic operators with three independent orbit vectors (full open-access text checked)."
+  - title: "Refined numerical radius estimates and Euclidean operator radius"
+    authors:
+      - "Pintu Bhunia"
+      - "Rukaya Majeed"
+    id: "arXiv:2603.03962"
+    type: paper
+    location: "https://arxiv.org/abs/2603.03962"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "arXiv:2603.03962 (2026). General numerical radius and Fong-Holbrook commutator bounds without quadratic-operator commuting-product refutation (abstract checked)."
+
+status:
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Proves all 4 of 4 compared claims (4 of 4 main results, 4 of 4 abstract claims; 10 explicit axiom queries in Verify.lean covering 6 specification definitions and 4 compared theorems) unconditionally in pure-kernel Lean 4."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud and local machines"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical discovery, counterexample search, Lean 4 formalization, and statement-fidelity checks, while local mechanical proof checking was performed by the Lean 4 kernel (lake build and Verify.lean axiom checks); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the package without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks on Solution.lean and the library) performed local mechanical proof checking. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "All 4 of 4 compared theorems (4 of 4 main results, 4 of 4 abstract claims) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and zero unformalized ledger claims. Over C, IsQuadratic A l1 l2 ((A - l1 I)(A - l2 I) = 0) is equivalent to A^2 + aA + bI = 0 (Gau and Wu 2014, p. 353)."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked via HolbrookQuadraticCounterexample/Verify.lean and HolbrookQuadraticCounterexample/Sanity.lean (10 explicit axiom queries in Verify.lean covering all 6 specification definitions and all 4 compared theorems; public Sanity theorems covering all 6 specification definitions in Challenge.lean and the binder-bearing compared theorem C04; zero sorry, zero native_decide, and standard axioms only in Solution.lean and the audited library; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in HolbrookQuadraticCounterexample/fidelity.json maps all 4 formal Lean theorem statements against their informal mathematical statements, together with hypothesis-satisfiability witness references and footgun signoffs. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "HolbrookQuadraticCounterexample"
+  statements:
+    - source: "C01 (Challenge.lean)"
+      lean: "HolbrookQuadraticCounterexample.not_holbrook_commuting_product_quadratic"
+      module: "Challenge"
+      status: proved
+      note: "Main refutation of Gau and Wu (2014, Section 4, p. 364): negation of the universal commuting-product numerical radius bound w(AB) <= ||A|| w(B) for quadratic A and commuting B."
+    - source: "C02 (Challenge.lean)"
+      lean: "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic"
+      module: "Challenge"
+      status: proved
+      note: "Explicit 4 x 4 integer counterexample (witnessA, witnessB): AB = BA, (A - 20 I)^2 = 0, ||A|| = 25, w(B) <= 11, w(AB) >= 1926/7 > 275, and ||A|| w(B) < w(AB)."
+    - source: "C03 (Challenge.lean)"
+      lean: "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds"
+      module: "Challenge"
+      status: proved
+      note: "Certified quantitative lower bound w(AB) >= (1926/1925) * ||A|| w(B) > ||A|| w(B) with positive ||A|| and w(B)."
+    - source: "C04 (Challenge.lean)"
+      lean: "HolbrookQuadraticCounterexample.holbrook_quadratic_fails_for_all_dim_ge_four"
+      module: "Challenge"
+      status: proved
+      note: "Failure of Holbrook's commuting-product inequality for quadratic A in every finite dimension n >= 4 via direct-sum embedding (witnessA + 20 I_{n-4}, witnessB + 0_{n-4})."
