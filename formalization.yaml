@@ -29,9 +29,9 @@ sources:
   - title: "Counterexample to Holbrook's Commuting-Product Inequality for Quadratic Operators"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/holbrook-quadratic-commuting-product-counterexample"
+    id: "https://doi.org/10.5281/zenodo.25230326"
     type: paper
-    location: "https://mathdiscoveries.org/results/holbrook-quadratic-commuting-product-counterexample"
+    location: "https://doi.org/10.5281/zenodo.25230326"
     relationship: formalizes
     author_endorsement: participated
     note: "Companion catalog record (https://mathdiscoveries.org/results/holbrook-quadratic-commuting-product-counterexample). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
