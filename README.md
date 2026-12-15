@@ -39,7 +39,7 @@ lake build HolbrookQuadraticCounterexample Challenge Solution \
 
 ## Prior Work and Antecedents
 
-- John A. R. Holbrook, *Multiplicative properties of the numerical radius in operator theory*, *J. Reine Angew. Math.* **237** (1969), 166–174, `doi:10.1515/crll.1969.237.166` (`Zbl 0176.43502`): posed the commuting-product numerical radius conjecture, established the sharp general ($4$) and commuting ($2$) constants, and proved the doubly commuting / normal case.
+- John A. R. Holbrook, *Multiplicative properties of the numerical radius in operator theory*, *J. Reine Angew. Math.* **237** (1969), 166–174, `doi:10.1515/crll.1969.237.166` (`Zbl 0176.43502`): posed the commuting-product numerical radius conjecture, established the sharp constants $4$ (general) and $2$ (commuting) in $w(AB) \le C\,w(A)\,w(B)$, and proved the doubly commuting / normal case.
 - Tsuyoshi Ando, *Structure of operators with numerical radius one*, *Acta Sci. Math. (Szeged)* **34** (1973), 11–15: classical Hermitian dilation characterization of $w(B) \le r$ (the sufficiency direction is proved directly in `Main.lean` and the companion preprint).
 - Kazuyoshi Okubo and Tsuyoshi Ando, *Operator radii of commuting products*, *Proc. Amer. Math. Soc.* **56** (1976), 203–210, `doi:10.1090/s0002-9939-1976-0405132-6`: records Crabb's general commuting upper bound $w(AB) \le (\sqrt{2 + 2\sqrt{3}}/2)\,\|A\|\,w(B) \approx 1.1688\,\|A\|\,w(B)$.
 - Vladimír Müller, *The numerical radius of a commuting product*, *Michigan Math. J.* **35** (1988), 255–260, `doi:10.1307/mmj/1029003752` (`Zbl 0692.47004`): first counterexample for general commuting operators ($12$-dimensional, $c > 1.01$).

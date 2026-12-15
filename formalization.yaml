@@ -43,7 +43,7 @@ sources:
     location: "https://doi.org/10.1515/crll.1969.237.166"
     relationship: background
     author_endorsement: n/a
-    note: "J. Reine Angew. Math. 237 (1969), 166-174, Zbl 0176.43502. Posed the commuting-product conjecture, proved sharp bounds 4 (general) and 2 (commuting), and settled doubly commuting / normal pairs (verified via Gau and Wu 2014, pp. 361-362)."
+    note: "J. Reine Angew. Math. 237 (1969), 166-174, Zbl 0176.43502. Posed the commuting-product conjecture, proved the sharp constants 4 (general) and 2 (commuting) in w(AB) <= C w(A) w(B), and settled doubly commuting / normal pairs (verified via Gau and Wu 2014, pp. 361-362)."
   - title: "Structure of operators with numerical radius one"
     authors:
       - "Tsuyoshi Ando"
