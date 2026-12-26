@@ -1,0 +1,582 @@
+{
+  "checks": [
+    {
+      "detail": "AB = BA exact",
+      "name": "commutes_exact",
+      "ok": true
+    },
+    {
+      "detail": "(A - 20 I_4)^2 = 0",
+      "name": "quadratic_exact",
+      "ok": true
+    },
+    {
+      "detail": "625 I - A^T A = K^T K",
+      "name": "op_norm_sos_exact",
+      "ok": true
+    },
+    {
+      "detail": "||A u||^2 / ||u||^2 = 25625/41 = 625",
+      "name": "op_norm_attained",
+      "ok": true
+    },
+    {
+      "detail": "||A v_min||^2 / ||v_min||^2 = 10496/41 = 256 (sigma_min = 16)",
+      "name": "min_sv_attained",
+      "ok": true
+    },
+    {
+      "detail": "H = H^T",
+      "name": "ando_H_symmetric",
+      "ok": true
+    },
+    {
+      "detail": "all 8 pivots D_k > 0",
+      "name": "ando_D_positive",
+      "ok": true
+    },
+    {
+      "detail": "exact 8x8 rational M = L D L^T",
+      "name": "ando_M_eq_LDLt",
+      "ok": true
+    },
+    {
+      "detail": "e_1^* B e_1 = 7 > 0",
+      "name": "wB_pos_witness",
+      "ok": true
+    },
+    {
+      "detail": "AB x0 = (2893, 1143, 1940, 940)",
+      "name": "ab_x0_exact",
+      "ok": true
+    },
+    {
+      "detail": "28890/105 = 1926/7",
+      "name": "quad_val_exact",
+      "ok": true
+    },
+    {
+      "detail": "1926/7 > 275 = 25 * 11",
+      "name": "strict_violation",
+      "ok": true
+    },
+    {
+      "detail": "1926/1925 > 1",
+      "name": "ratio_exact",
+      "ok": true
+    },
+    {
+      "detail": "commutativity, (A_n - 20 I)^2 = 0, and Rayleigh witness verified for n in {4, 5, 6, 8}",
+      "name": "direct_sum_padding_checked",
+      "ok": true
+    },
+    {
+      "detail": "w(B) ~ 10.949802",
+      "name": "num_consistency_wB",
+      "ok": true
+    },
+    {
+      "detail": "w(AB) ~ 275.694703",
+      "name": "num_consistency_wAB",
+      "ok": true
+    },
+    {
+      "detail": "w(AB) < w(A)||B|| ~ 493.3390",
+      "name": "num_consistency_gauwu",
+      "ok": true
+    },
+    {
+      "detail": "Lean receipt PASS and native_decide disallowed",
+      "name": "lean_receipt_pass",
+      "ok": true
+    },
+    {
+      "detail": "axioms.out SHA-256 matches receipt.json",
+      "name": "axioms_sha_matches",
+      "ok": true
+    },
+    {
+      "detail": "10 decls audited, standard axioms only",
+      "name": "lean_std_axioms_only",
+      "ok": true
+    },
+    {
+      "detail": "10 audited decls",
+      "name": "verify_decl_count_matches",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "Au_norm_sq": {
+      "auxiliary": false,
+      "key": "Au_norm_sq",
+      "note": "Squared norm ||A u||^2 = 25625 = 625 * 41",
+      "ratio": null,
+      "raw": "25625",
+      "tex": "25{,}625",
+      "word": "twenty-five thousand six hundred twenty-five"
+    },
+    "ab_lower_dec": {
+      "auxiliary": false,
+      "key": "ab_lower_dec",
+      "note": "Decimal value of 1926/7",
+      "ratio": null,
+      "raw": "275.142857",
+      "tex": "275.142857",
+      "word": null
+    },
+    "ab_lower_den": {
+      "auxiliary": false,
+      "key": "ab_lower_den",
+      "note": "Reduced denominator of w(AB) >= 1926/7",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "ab_lower_num": {
+      "auxiliary": false,
+      "key": "ab_lower_num",
+      "note": "Reduced numerator of w(AB) >= 1926/7",
+      "ratio": null,
+      "raw": "1926",
+      "tex": "1926",
+      "word": "one thousand nine hundred twenty-six"
+    },
+    "ab_x0_0": {
+      "auxiliary": false,
+      "key": "ab_x0_0",
+      "note": "Entry 0 of (AB)v",
+      "ratio": null,
+      "raw": "2893",
+      "tex": "2893",
+      "word": "two thousand eight hundred ninety-three"
+    },
+    "ab_x0_1": {
+      "auxiliary": false,
+      "key": "ab_x0_1",
+      "note": "Entry 1 of (AB)v",
+      "ratio": null,
+      "raw": "1143",
+      "tex": "1143",
+      "word": "one thousand one hundred forty-three"
+    },
+    "ab_x0_2": {
+      "auxiliary": false,
+      "key": "ab_x0_2",
+      "note": "Entry 2 of (AB)v",
+      "ratio": null,
+      "raw": "1940",
+      "tex": "1940",
+      "word": "one thousand nine hundred forty"
+    },
+    "ab_x0_3": {
+      "auxiliary": false,
+      "key": "ab_x0_3",
+      "note": "Entry 3 of (AB)v",
+      "ratio": null,
+      "raw": "940",
+      "tex": "940",
+      "word": "nine hundred forty"
+    },
+    "ando_d0": {
+      "auxiliary": false,
+      "key": "ando_d0",
+      "note": "Exact rational Ando pivot D_0",
+      "ratio": null,
+      "raw": "37/2",
+      "tex": "37/2",
+      "word": null
+    },
+    "ando_d0_dec": {
+      "auxiliary": true,
+      "key": "ando_d0_dec",
+      "note": "Decimal Ando pivot D_0",
+      "ratio": null,
+      "raw": "18.500000",
+      "tex": "18.500000",
+      "word": null
+    },
+    "ando_d1": {
+      "auxiliary": false,
+      "key": "ando_d1",
+      "note": "Exact rational Ando pivot D_1",
+      "ratio": null,
+      "raw": "215/74",
+      "tex": "215/74",
+      "word": null
+    },
+    "ando_d1_dec": {
+      "auxiliary": true,
+      "key": "ando_d1_dec",
+      "note": "Decimal Ando pivot D_1",
+      "ratio": null,
+      "raw": "2.905405",
+      "tex": "2.905405",
+      "word": null
+    },
+    "ando_d2": {
+      "auxiliary": false,
+      "key": "ando_d2",
+      "note": "Exact rational Ando pivot D_2",
+      "ratio": null,
+      "raw": "6987/430",
+      "tex": "6987/430",
+      "word": null
+    },
+    "ando_d2_dec": {
+      "auxiliary": true,
+      "key": "ando_d2_dec",
+      "note": "Decimal Ando pivot D_2",
+      "ratio": null,
+      "raw": "16.248837",
+      "tex": "16.248837",
+      "word": null
+    },
+    "ando_d3": {
+      "auxiliary": false,
+      "key": "ando_d3",
+      "note": "Exact rational Ando pivot D_3",
+      "ratio": null,
+      "raw": "14234/6987",
+      "tex": "14234/6987",
+      "word": null
+    },
+    "ando_d3_dec": {
+      "auxiliary": true,
+      "key": "ando_d3_dec",
+      "note": "Decimal Ando pivot D_3",
+      "ratio": null,
+      "raw": "2.037212",
+      "tex": "2.037212",
+      "word": null
+    },
+    "ando_d4": {
+      "auxiliary": false,
+      "key": "ando_d4",
+      "note": "Exact rational Ando pivot D_4",
+      "ratio": null,
+      "raw": "37459/14234",
+      "tex": "37459/14234",
+      "word": null
+    },
+    "ando_d4_dec": {
+      "auxiliary": true,
+      "key": "ando_d4_dec",
+      "note": "Decimal Ando pivot D_4",
+      "ratio": null,
+      "raw": "2.631657",
+      "tex": "2.631657",
+      "word": null
+    },
+    "ando_d5": {
+      "auxiliary": false,
+      "key": "ando_d5",
+      "note": "Exact rational Ando pivot D_5",
+      "ratio": null,
+      "raw": "29967/37459",
+      "tex": "29967/37459",
+      "word": null
+    },
+    "ando_d5_dec": {
+      "auxiliary": true,
+      "key": "ando_d5_dec",
+      "note": "Decimal Ando pivot D_5",
+      "ratio": null,
+      "raw": "0.799995",
+      "tex": "0.799995",
+      "word": null
+    },
+    "ando_d6": {
+      "auxiliary": false,
+      "key": "ando_d6",
+      "note": "Exact rational Ando pivot D_6",
+      "ratio": null,
+      "raw": "62423/39956",
+      "tex": "62423/39956",
+      "word": null
+    },
+    "ando_d6_dec": {
+      "auxiliary": true,
+      "key": "ando_d6_dec",
+      "note": "Decimal Ando pivot D_6",
+      "ratio": null,
+      "raw": "1.562294",
+      "tex": "1.562294",
+      "word": null
+    },
+    "ando_d7": {
+      "auxiliary": false,
+      "key": "ando_d7",
+      "note": "Exact rational Ando pivot D_7",
+      "ratio": null,
+      "raw": "7014/62423",
+      "tex": "7014/62423",
+      "word": null
+    },
+    "ando_d7_dec": {
+      "auxiliary": true,
+      "key": "ando_d7_dec",
+      "note": "Decimal Ando pivot D_7",
+      "ratio": null,
+      "raw": "0.112362",
+      "tex": "0.112362",
+      "word": null
+    },
+    "ando_dim": {
+      "auxiliary": false,
+      "key": "ando_dim",
+      "note": "Dimension of Ando dilation matrix M = L D L^T",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "ando_gap_pct": {
+      "auxiliary": true,
+      "key": "ando_gap_pct",
+      "note": "Percentage gap (11 - w(B))/w(B)",
+      "ratio": null,
+      "raw": "0.46",
+      "tex": "0.46",
+      "word": null
+    },
+    "ando_min_pivot_dec": {
+      "auxiliary": true,
+      "key": "ando_min_pivot_dec",
+      "note": "Smallest Ando pivot D_7 = 7014/62423",
+      "ratio": null,
+      "raw": "0.112362",
+      "tex": "0.112362",
+      "word": null
+    },
+    "claim_abs_cmp": {
+      "auxiliary": false,
+      "key": "claim_abs_cmp",
+      "note": "Abstract claims compared and verified in Lean 4",
+      "ratio": "4 of 4",
+      "raw": "4/4",
+      "tex": "4 of 4",
+      "word": null
+    },
+    "claim_main_lean": {
+      "auxiliary": false,
+      "key": "claim_main_lean",
+      "note": "Main theorems verified in pure-kernel Lean 4",
+      "ratio": "4 of 4",
+      "raw": "4/4",
+      "tex": "4 of 4",
+      "word": null
+    },
+    "cmp_theorems": {
+      "auxiliary": false,
+      "key": "cmp_theorems",
+      "note": "Compared theorems in Challenge.lean / Solution.lean",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "gau_wu_rhs_num": {
+      "auxiliary": true,
+      "key": "gau_wu_rhs_num",
+      "note": "Numerical value of w(A)||B||",
+      "ratio": null,
+      "raw": "493.3390",
+      "tex": "493.3390",
+      "word": null
+    },
+    "min_sv_A": {
+      "auxiliary": false,
+      "key": "min_sv_A",
+      "note": "Smaller singular value of A (multiplicity 2)",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "min_sv_A_sq": {
+      "auxiliary": false,
+      "key": "min_sv_A_sq",
+      "note": "Squared smaller singular value of A = 256",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "normB_num": {
+      "auxiliary": true,
+      "key": "normB_num",
+      "note": "Numerical value of ||B||",
+      "ratio": null,
+      "raw": "20.136286",
+      "tex": "20.136286",
+      "word": null
+    },
+    "num_radius_B_lower_int": {
+      "auxiliary": false,
+      "key": "num_radius_B_lower_int",
+      "note": "Exact lower bound w(B) >= e_1^* B e_1 = 7 > 0",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "num_radius_B_upper": {
+      "auxiliary": false,
+      "key": "num_radius_B_upper",
+      "note": "Certified Ando-dilation upper bound w(B) <= 11",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "op_norm_A": {
+      "auxiliary": false,
+      "key": "op_norm_A",
+      "note": "Exact operator norm ||A|| = 25 (singular values 25, 25, 16, 16)",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "op_norm_A_sq": {
+      "auxiliary": false,
+      "key": "op_norm_A_sq",
+      "note": "Squared operator norm ||A||^2 = 625",
+      "ratio": null,
+      "raw": "625",
+      "tex": "625",
+      "word": "six hundred twenty-five"
+    },
+    "prod_upper": {
+      "auxiliary": false,
+      "key": "prod_upper",
+      "note": "Certified upper bound ||A|| * 11 = 25 * 11 = 275",
+      "ratio": null,
+      "raw": "275",
+      "tex": "275",
+      "word": "two hundred seventy-five"
+    },
+    "ratio_lower_dec": {
+      "auxiliary": false,
+      "key": "ratio_lower_dec",
+      "note": "Decimal value of 1926/1925",
+      "ratio": null,
+      "raw": "1.000519",
+      "tex": "1.000519",
+      "word": null
+    },
+    "ratio_lower_den": {
+      "auxiliary": false,
+      "key": "ratio_lower_den",
+      "note": "Certified ratio denominator 1926/1925 > 1",
+      "ratio": null,
+      "raw": "1925",
+      "tex": "1925",
+      "word": "one thousand nine hundred twenty-five"
+    },
+    "ratio_lower_num": {
+      "auxiliary": false,
+      "key": "ratio_lower_num",
+      "note": "Certified ratio numerator 1926/1925 > 1",
+      "ratio": null,
+      "raw": "1926",
+      "tex": "1926",
+      "word": "one thousand nine hundred twenty-six"
+    },
+    "sanity_theorems": {
+      "auxiliary": false,
+      "key": "sanity_theorems",
+      "note": "Public Sanity.lean theorems covering definitions and nonvacuity",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "true_ratio_num": {
+      "auxiliary": true,
+      "key": "true_ratio_num",
+      "note": "Numerical ratio w(AB)/(||A|| w(B))",
+      "ratio": null,
+      "raw": "1.007122",
+      "tex": "1.007122",
+      "word": null
+    },
+    "u_norm_sq": {
+      "auxiliary": false,
+      "key": "u_norm_sq",
+      "note": "Squared norm of attainment vector u = (4, 0, 5, 0)",
+      "ratio": null,
+      "raw": "41",
+      "tex": "41",
+      "word": "forty-one"
+    },
+    "verify_decls": {
+      "auxiliary": false,
+      "key": "verify_decls",
+      "note": "Audited public declarations in Verify.lean (6 defs + 4 theorems)",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "wAB_num": {
+      "auxiliary": true,
+      "key": "wAB_num",
+      "note": "Numerical value of w(AB)",
+      "ratio": null,
+      "raw": "275.694703",
+      "tex": "275.694703",
+      "word": null
+    },
+    "wA_exact": {
+      "auxiliary": false,
+      "key": "wA_exact",
+      "note": "Exact numerical radius w(A) = 20 + 9/2 = 49/2",
+      "ratio": null,
+      "raw": "24.5",
+      "tex": "24.5",
+      "word": null
+    },
+    "wB_num": {
+      "auxiliary": true,
+      "key": "wB_num",
+      "note": "Numerical value of w(B)",
+      "ratio": null,
+      "raw": "10.949802",
+      "tex": "10.949802",
+      "word": null
+    },
+    "witness_dim": {
+      "auxiliary": false,
+      "key": "witness_dim",
+      "note": "Dimension of explicit integer witness matrices A and B",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "x0_norm_sq": {
+      "auxiliary": false,
+      "key": "x0_norm_sq",
+      "note": "Squared Euclidean norm of integer test vector (4,6,2,7)",
+      "ratio": null,
+      "raw": "105",
+      "tex": "105",
+      "word": "one hundred five"
+    },
+    "x0_quad_num": {
+      "auxiliary": false,
+      "key": "x0_quad_num",
+      "note": "Exact numerator x0^T (AB) x0 = 28890",
+      "ratio": null,
+      "raw": "28890",
+      "tex": "28{,}890",
+      "word": "twenty-eight thousand eight hundred ninety"
+    }
+  }
+}

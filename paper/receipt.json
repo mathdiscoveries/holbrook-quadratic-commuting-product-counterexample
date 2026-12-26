@@ -1,0 +1,613 @@
+{
+  "status": "PASS",
+  "verify_file": "HolbrookQuadraticCounterexample/Verify.lean",
+  "declarations_verified": 10,
+  "axioms_stdout_sha256": "dd3e0704a2225c4e7362c7dc9aeeb29cdf03a5df885e72fdf6b676380015153c",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 38,
+      "kind": "nat_truncating_sub",
+      "declaration": "HolbrookQuadraticCounterexample.IsQuadratic",
+      "snippet": "(A - l₁ • (1 : Matrix (Fin n) (Fin n) ℂ)) *",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 82,
+      "kind": "division_operator",
+      "declaration": "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds",
+      "snippet": "(1926 : ℝ) / 1925 * (opNorm A * numRadius B) ≤ numRadius (A * B)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 28,
+      "kind": "junk_value_api",
+      "declaration": "HolbrookQuadraticCounterexample.numRadius",
+      "api": "sSup",
+      "snippet": "sSup {r : ℝ | ∃ x : Fin n → ℂ, IsUnitVec x ∧",
+      "details": [
+        "sSup",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 33,
+      "kind": "junk_value_api",
+      "declaration": "HolbrookQuadraticCounterexample.opNorm",
+      "api": "sSup",
+      "snippet": "sSup {r : ℝ | ∃ x : Fin n → ℂ, IsUnitVec x ∧",
+      "details": [
+        "sSup",
+        "Real.sqrt",
+        "SupSet.sSup"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 72,
+      "kind": "division_operator",
+      "declaration": "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic",
+      "snippet": "(1926 : ℝ) / 7 ≤ numRadius (witnessA * witnessB) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 4,
+    "exact_lean_claims": 4,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 4,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "HolbrookQuadraticCounterexample.IsUnitVec": "{n : Nat} → (Fin n → Complex) → Prop",
+      "HolbrookQuadraticCounterexample.numRadius": "{n : Nat} → Matrix (Fin n) (Fin n) Complex → Real",
+      "HolbrookQuadraticCounterexample.opNorm": "{n : Nat} → Matrix (Fin n) (Fin n) Complex → Real",
+      "HolbrookQuadraticCounterexample.IsQuadratic": "{n : Nat} → Matrix (Fin n) (Fin n) Complex → Complex → Complex → Prop",
+      "HolbrookQuadraticCounterexample.witnessA": "Matrix (Fin 4) (Fin 4) Complex",
+      "HolbrookQuadraticCounterexample.witnessB": "Matrix (Fin 4) (Fin 4) Complex",
+      "HolbrookQuadraticCounterexample.not_holbrook_commuting_product_quadratic": "Not   (∀ (n : Nat),     instLTNat.lt 0 n →       ∀ (A B : Matrix (Fin n) (Fin n) Complex) (l₁ l₂ : Complex),         Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul A B)             (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul B A) →           HolbrookQuadraticCounterexample.IsQuadratic A l₁ l₂ →             Real.instLE.le               (HolbrookQuadraticCounterexample.numRadius (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul A B))               (instHMul.hMul (HolbrookQuadraticCounterexample.opNorm A) (HolbrookQuadraticCounterexample.numRadius B)))",
+      "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic": "And   (Eq     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul HolbrookQuadraticCounterexample.witnessA       HolbrookQuadraticCounterexample.witnessB)     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul HolbrookQuadraticCounterexample.witnessB       HolbrookQuadraticCounterexample.witnessA))   (And (HolbrookQuadraticCounterexample.IsQuadratic HolbrookQuadraticCounterexample.witnessA 20 20)     (And (Eq (HolbrookQuadraticCounterexample.opNorm HolbrookQuadraticCounterexample.witnessA) 25)       (And (Real.instLE.le (HolbrookQuadraticCounterexample.numRadius HolbrookQuadraticCounterexample.witnessB) 11)         (And           (Real.instLE.le (1926 / 7)             (HolbrookQuadraticCounterexample.numRadius               (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul HolbrookQuadraticCounterexample.witnessA                 HolbrookQuadraticCounterexample.witnessB)))           (Real.instLT.lt             (instHMul.hMul (HolbrookQuadraticCounterexample.opNorm HolbrookQuadraticCounterexample.witnessA)               (HolbrookQuadraticCounterexample.numRadius HolbrookQuadraticCounterexample.witnessB))             (HolbrookQuadraticCounterexample.numRadius               (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul HolbrookQuadraticCounterexample.witnessA                 HolbrookQuadraticCounterexample.witnessB)))))))",
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds": "Exists fun n =>   Exists fun x =>     Exists fun A =>       Exists fun B =>         Exists fun l₁ =>           Exists fun l₂ =>             And               (Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul A B)                 (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul B A))               (And (HolbrookQuadraticCounterexample.IsQuadratic A l₁ l₂)                 (And (Real.instLT.lt 0 (HolbrookQuadraticCounterexample.opNorm A))                   (And (Real.instLT.lt 0 (HolbrookQuadraticCounterexample.numRadius B))                     (Real.instLE.le                       (instHMul.hMul (1926 / 1925)                         (instHMul.hMul (HolbrookQuadraticCounterexample.opNorm A)                           (HolbrookQuadraticCounterexample.numRadius B)))                       (HolbrookQuadraticCounterexample.numRadius                         (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul A B))))))",
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_fails_for_all_dim_ge_four": "∀ (n : Nat),   instLENat.le 4 n →     Exists fun A =>       Exists fun B =>         Exists fun l₁ =>           Exists fun l₂ =>             And               (Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul A B)                 (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul B A))               (And (HolbrookQuadraticCounterexample.IsQuadratic A l₁ l₂)                 (Real.instLT.lt                   (instHMul.hMul (HolbrookQuadraticCounterexample.opNorm A)                     (HolbrookQuadraticCounterexample.numRadius B))                   (HolbrookQuadraticCounterexample.numRadius (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul A B))))"
+    },
+    "verify_axiom_queries_count": 10,
+    "trusted_definition_surface": [],
+    "custom_definition_count": 0,
+    "spec_comparator_checked": 10,
+    "spec_comparator_theorems_checked": 4,
+    "spec_comparator_definitions_checked": 6,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "HolbrookQuadraticCounterexample.not_holbrook_commuting_product_quadratic": "¬∀ (n : ℕ), 0 < n → ∀ (A B : Matrix (Fin n) (Fin n) ℂ) (l₁ l₂ : ℂ), A * B = B * A → HolbrookQuadraticCounterexample.IsQuadratic A l₁ l₂ → HolbrookQuadraticCounterexample.numRadius (A * B) ≤ HolbrookQuadraticCounterexample.opNorm A * HolbrookQuadraticCounterexample.numRadius B",
+      "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic": "HolbrookQuadraticCounterexample.witnessA * HolbrookQuadraticCounterexample.witnessB = HolbrookQuadraticCounterexample.witnessB * HolbrookQuadraticCounterexample.witnessA ∧ HolbrookQuadraticCounterexample.IsQuadratic HolbrookQuadraticCounterexample.witnessA 20 20 ∧ HolbrookQuadraticCounterexample.opNorm HolbrookQuadraticCounterexample.witnessA = 25 ∧ HolbrookQuadraticCounterexample.numRadius HolbrookQuadraticCounterexample.witnessB ≤ 11 ∧ 1926 / 7 ≤ HolbrookQuadraticCounterexample.numRadius (HolbrookQuadraticCounterexample.witnessA * HolbrookQuadraticCounterexample.witnessB) ∧ HolbrookQuadraticCounterexample.opNorm HolbrookQuadraticCounterexample.witnessA * HolbrookQuadraticCounterexample.numRadius HolbrookQuadraticCounterexample.witnessB < HolbrookQuadraticCounterexample.numRadius (HolbrookQuadraticCounterexample.witnessA * HolbrookQuadraticCounterexample.witnessB)",
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds": "∃ (n : ℕ) (_ : 0 < n) (A : Matrix (Fin n) (Fin n) ℂ) (B : Matrix (Fin n) (Fin n) ℂ) (l₁ : ℂ) (l₂ : ℂ), A * B = B * A ∧ HolbrookQuadraticCounterexample.IsQuadratic A l₁ l₂ ∧ 0 < HolbrookQuadraticCounterexample.opNorm A ∧ 0 < HolbrookQuadraticCounterexample.numRadius B ∧ 1926 / 1925 * (HolbrookQuadraticCounterexample.opNorm A * HolbrookQuadraticCounterexample.numRadius B) ≤ HolbrookQuadraticCounterexample.numRadius (A * B)",
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_fails_for_all_dim_ge_four": "∀ (n : ℕ), 4 ≤ n → ∃ (A : Matrix (Fin n) (Fin n) ℂ) (B : Matrix (Fin n) (Fin n) ℂ) (l₁ : ℂ) (l₂ : ℂ), A * B = B * A ∧ HolbrookQuadraticCounterexample.IsQuadratic A l₁ l₂ ∧ HolbrookQuadraticCounterexample.opNorm A * HolbrookQuadraticCounterexample.numRadius B < HolbrookQuadraticCounterexample.numRadius (A * B)"
+    },
+    "statement_sha256": {
+      "HolbrookQuadraticCounterexample.not_holbrook_commuting_product_quadratic": "8c884fc9a1c5d6a03588ae1126e8ab8b7ff34475b09d4eeb05b6db16b1259ca3",
+      "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic": "037976968f3bc1e453f2f2c504b903ea312c8796db97a25457a84e3c3dd94d64",
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds": "778da7f6a66e944b480ced9401340b0810f0caf02d9ec38fcb867eb12ac800c4",
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_fails_for_all_dim_ge_four": "d8b12e893787e74a2bf4541ed1fe0b8e2e2c1805f0b66d55dc8e65f82ebc3b86"
+    },
+    "binders": {
+      "HolbrookQuadraticCounterexample.not_holbrook_commuting_product_quadratic": 0,
+      "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic": 0,
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds": 0,
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_fails_for_all_dim_ge_four": 2
+    },
+    "witness_coverage": {
+      "HolbrookQuadraticCounterexample.not_holbrook_commuting_product_quadratic": "inapplicable",
+      "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic": "inapplicable",
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds": "inapplicable",
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_fails_for_all_dim_ge_four": "required"
+    },
+    "nonvacuity": {
+      "HolbrookQuadraticCounterexample.not_holbrook_commuting_product_quadratic": "True",
+      "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic": "True",
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds": "True",
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_fails_for_all_dim_ge_four": "∃ (n : ℕ) (_ : 4 ≤ n), True"
+    },
+    "witnesses": {
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_fails_for_all_dim_ge_four": [
+        "HolbrookQuadraticCounterexample.Sanity.holbrook_quadratic_fails_for_all_dim_ge_four_nonvacuous"
+      ],
+      "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds": [],
+      "HolbrookQuadraticCounterexample.not_holbrook_commuting_product_quadratic": [],
+      "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic": []
+    },
+    "surface": [
+      "HolbrookQuadraticCounterexample.opNorm",
+      "HolbrookQuadraticCounterexample.IsUnitVec",
+      "HolbrookQuadraticCounterexample.numRadius",
+      "HolbrookQuadraticCounterexample.IsQuadratic",
+      "HolbrookQuadraticCounterexample.witnessB",
+      "HolbrookQuadraticCounterexample.witnessA"
+    ],
+    "domain_model_surface": [
+      "HolbrookQuadraticCounterexample.opNorm",
+      "HolbrookQuadraticCounterexample.IsUnitVec",
+      "HolbrookQuadraticCounterexample.numRadius",
+      "HolbrookQuadraticCounterexample.IsQuadratic",
+      "HolbrookQuadraticCounterexample.witnessB",
+      "HolbrookQuadraticCounterexample.witnessA"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "HolbrookQuadraticCounterexample.numRadius",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "HolbrookQuadraticCounterexample.opNorm",
+        "details": [
+          "Real.sqrt",
+          "SupSet.sSup"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.numRadius",
+          "HolbrookQuadraticCounterexample.witnessA",
+          "HolbrookQuadraticCounterexample.witnessB"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.numRadius_pos",
+        "statement": "1926 / 7 ≤ HolbrookQuadraticCounterexample.numRadius (HolbrookQuadraticCounterexample.witnessA * HolbrookQuadraticCounterexample.witnessB)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.witnessB"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.witnessB_entry_pos",
+        "statement": "HolbrookQuadraticCounterexample.witnessB 0 1 = 15"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "HolbrookQuadraticCounterexample.Sanity.holbrook_quadratic_fails_for_all_dim_ge_four_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 4 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.numRadius",
+          "HolbrookQuadraticCounterexample.witnessB"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.numRadius_neg",
+        "statement": "HolbrookQuadraticCounterexample.numRadius HolbrookQuadraticCounterexample.witnessB ≠ 20"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.witnessB"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.witnessB_entry_neg",
+        "statement": "HolbrookQuadraticCounterexample.witnessB 2 0 ≠ 15"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.IsUnitVec"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.isUnitVec_neg",
+        "statement": "¬HolbrookQuadraticCounterexample.IsUnitVec ![0, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.opNorm",
+          "HolbrookQuadraticCounterexample.witnessA"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.opNorm_pos",
+        "statement": "HolbrookQuadraticCounterexample.opNorm HolbrookQuadraticCounterexample.witnessA = 25"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.witnessA"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.witnessA_entry_pos",
+        "statement": "HolbrookQuadraticCounterexample.witnessA 0 2 = 9"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.witnessA"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.witnessA_entry_neg",
+        "statement": "HolbrookQuadraticCounterexample.witnessA 2 0 ≠ 9"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.IsUnitVec"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.isUnitVec_pos",
+        "statement": "HolbrookQuadraticCounterexample.IsUnitVec ![1, 0]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.IsQuadratic"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.isQuadratic_pos",
+        "statement": "HolbrookQuadraticCounterexample.IsQuadratic !![0, 1; 0, 0] 0 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.opNorm",
+          "HolbrookQuadraticCounterexample.witnessA"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.opNorm_neg",
+        "statement": "HolbrookQuadraticCounterexample.opNorm HolbrookQuadraticCounterexample.witnessA ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.IsQuadratic"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.isQuadratic_neg",
+        "statement": "¬HolbrookQuadraticCounterexample.IsQuadratic !![0, 1, 0; 0, 0, 1; 0, 0, 0] 0 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "HolbrookQuadraticCounterexample.IsQuadratic"
+        ],
+        "name": "HolbrookQuadraticCounterexample.Sanity.holbrook_hypotheses_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 0 < n) (A : Matrix (Fin n) (Fin n) ℂ) (B : Matrix (Fin n) (Fin n) ℂ) (l₁ : ℂ) (l₂ : ℂ), A * B = B * A ∧ HolbrookQuadraticCounterexample.IsQuadratic A l₁ l₂"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "HolbrookQuadraticCounterexample.Sanity.holbrook_hypotheses_nonvacuous",
+        "HolbrookQuadraticCounterexample.Sanity.isQuadratic_pos",
+        "HolbrookQuadraticCounterexample.Sanity.isUnitVec_pos",
+        "HolbrookQuadraticCounterexample.Sanity.numRadius_pos",
+        "HolbrookQuadraticCounterexample.Sanity.opNorm_pos",
+        "HolbrookQuadraticCounterexample.Sanity.witnessA_entry_pos",
+        "HolbrookQuadraticCounterexample.Sanity.witnessB_entry_pos"
+      ],
+      "negative": [
+        "HolbrookQuadraticCounterexample.Sanity.isQuadratic_neg",
+        "HolbrookQuadraticCounterexample.Sanity.isUnitVec_neg",
+        "HolbrookQuadraticCounterexample.Sanity.numRadius_neg",
+        "HolbrookQuadraticCounterexample.Sanity.opNorm_neg",
+        "HolbrookQuadraticCounterexample.Sanity.witnessA_entry_neg",
+        "HolbrookQuadraticCounterexample.Sanity.witnessB_entry_neg"
+      ]
+    }
+  },
+  "target": "HolbrookQuadraticCounterexample",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "HolbrookQuadraticCounterexample/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "532b129436a3365c0f306950f7f55f693fabfeb58636234ec25b8cb4c60da099",
+  "per_file_sha256": {
+    "HolbrookQuadraticCounterexample.lean": "7518e7eedf66bb9d008a686245bf629c5a9950e9bda3b3b4c4ba32650a51a30c",
+    "HolbrookQuadraticCounterexample/Defs.lean": "4726691ad9500a035b56ef02105ce90de5394b7264407499d00512ede48403b0",
+    "HolbrookQuadraticCounterexample/Main.lean": "549b7301921c56e6f92b8ee81bf0668ddf4590868c6224a3eb87373baf90e710",
+    "HolbrookQuadraticCounterexample/Sanity.lean": "ac6faa251ddadfe1751990863ae699041067fa9c629ebd82fe0706931232c26b",
+    "HolbrookQuadraticCounterexample/Verify.lean": "38b428148e43ba4581423c1824c598f3257181f4db407a290c825ef156af25e2"
+  },
+  "inputs_sha256": {
+    "HolbrookQuadraticCounterexample/Verify.lean": "38b428148e43ba4581423c1824c598f3257181f4db407a290c825ef156af25e2",
+    "HolbrookQuadraticCounterexample.lean": "7518e7eedf66bb9d008a686245bf629c5a9950e9bda3b3b4c4ba32650a51a30c",
+    "HolbrookQuadraticCounterexample/Defs.lean": "4726691ad9500a035b56ef02105ce90de5394b7264407499d00512ede48403b0",
+    "HolbrookQuadraticCounterexample/Main.lean": "549b7301921c56e6f92b8ee81bf0668ddf4590868c6224a3eb87373baf90e710",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "5a1c91e1b5eaad5a7d4b21e36f599b3622dbdcfccfaba170eab2a3b5a6114953"
+  },
+  "per_file_code_signatures": {
+    "HolbrookQuadraticCounterexample.lean": {
+      "code_sha256": "f5896a641c91b873480bb3526779bd37662789995f5b81ae3097adf89cdb60c4",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HolbrookQuadraticCounterexample/Defs.lean": {
+      "code_sha256": "3c0c1bf43fae677618c2f4db024753f2fa3f57387140a631dcca8d1dac1c51df",
+      "code_lines": 33,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HolbrookQuadraticCounterexample/Main.lean": {
+      "code_sha256": "6eca5900823f30698f34e289ebb130f1310cffd57365d1080ee2e0481e410f0e",
+      "code_lines": 741,
+      "doc_slots": [
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          486,
+          false,
+          "decl_doc"
+        ],
+        [
+          499,
+          false,
+          "decl_doc"
+        ],
+        [
+          507,
+          false,
+          "decl_doc"
+        ],
+        [
+          727,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HolbrookQuadraticCounterexample/Sanity.lean": {
+      "code_sha256": "8f0e3b126fa7095cd80336de8980b538b744361a8ba948541f5f4ac6acf45f84",
+      "code_lines": 45,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          36,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HolbrookQuadraticCounterexample/Verify.lean": {
+      "code_sha256": "5522859e24123663a451cd83eb820d79be9f80b45ab28b338c7fdee3cee48da0",
+      "code_lines": 12,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "5a1c91e1b5eaad5a7d4b21e36f599b3622dbdcfccfaba170eab2a3b5a6114953",
+    "lakefile.toml": "d3d776be4177029ef48835a97c9e5430b8975ed3090b1505680137953382f9b9"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "HolbrookQuadraticCounterexample.Sanity.numRadius_pos",
+      "HolbrookQuadraticCounterexample.Sanity.witnessB_entry_pos",
+      "HolbrookQuadraticCounterexample.Sanity.holbrook_quadratic_fails_for_all_dim_ge_four_nonvacuous",
+      "HolbrookQuadraticCounterexample.Sanity.numRadius_neg",
+      "HolbrookQuadraticCounterexample.Sanity.witnessB_entry_neg",
+      "HolbrookQuadraticCounterexample.Sanity.isUnitVec_neg",
+      "HolbrookQuadraticCounterexample.Sanity.opNorm_pos",
+      "HolbrookQuadraticCounterexample.Sanity.witnessA_entry_pos",
+      "HolbrookQuadraticCounterexample.Sanity.witnessA_entry_neg",
+      "HolbrookQuadraticCounterexample.Sanity.isUnitVec_pos",
+      "HolbrookQuadraticCounterexample.Sanity.isQuadratic_pos",
+      "HolbrookQuadraticCounterexample.Sanity.opNorm_neg",
+      "HolbrookQuadraticCounterexample.Sanity.isQuadratic_neg",
+      "HolbrookQuadraticCounterexample.Sanity.holbrook_hypotheses_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 1,
+    "positive_tests": 7,
+    "negative_tests": 6,
+    "errors": []
+  }
+}
