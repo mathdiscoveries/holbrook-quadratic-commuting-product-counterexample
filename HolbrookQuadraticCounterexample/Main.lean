@@ -6,7 +6,13 @@ Authors: Tyler B. Hughes
 module
 
 public import HolbrookQuadraticCounterexample.Defs
-import Mathlib.Tactic
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Analysis.Complex.Basic
+public import Mathlib.Data.Rat.BigOperators
+public import Mathlib.Tactic.Convert
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.LinearCombination
 
 @[expose] public section
 

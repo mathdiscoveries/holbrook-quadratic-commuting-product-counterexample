@@ -49,10 +49,10 @@ sources:
       - "Tsuyoshi Ando"
     id: "ando1973"
     type: paper
-    location: "Acta Sci. Math. (Szeged) 34 (1973), 11-15"
-    relationship: background
+    location: "https://acta.bibl.u-szeged.hu/14381/1/math_034_011-015.pdf"
+    relationship: independently-proves
     author_endorsement: n/a
-    note: "Acta Sci. Math. (Szeged) 34 (1973), 11-15. Classical Hermitian block-dilation characterization of w(B) <= r; the sufficiency direction is proved directly in Main.lean (metadata checked)."
+    note: "Acta Sci. Math. (Szeged) 34 (1973), 11-15. Ando’s Theorem 1 characterizes w(T) ≤ 1 by factorization. Its proof relates the factors to a positive block matrix on pp. 13–14. The companion paper and Main.lean independently prove the sufficient implication in block form by choosing a complex phase. The Lean lemma quadForm_le_of_ando_psd_scaled covers real 4 × 4 blocks, r ≥ 0 and arbitrary complex test vectors. C02 (witness_refutes_holbrook_quadratic) uses it at r = 11 to prove w(witnessB) ≤ 11."
   - title: "Operator radii of commuting products"
     authors:
       - "Kazuyoshi Okubo"
@@ -81,16 +81,16 @@ sources:
     location: "https://doi.org/10.1307/mmj/1029003753"
     relationship: background
     author_endorsement: n/a
-    note: "Michigan Math. J. 35 (1988), 261-267, Zbl 0692.47005. Elementary 9x9 zero-one matrix counterexample giving c >= 1/cos(pi/10) approx 1.0514, plus cubic nilpotent failure of w(AB) <= w(A)||B|| (verified via Gau and Wu 2014, Example 4.4 and p. 364)."
+    note: "Michigan Math. J. 35 (1988), 261-267, Zbl 0692.47005. Elementary 9x9 zero-one matrix counterexample giving c >= 1/cos(pi/10) approx 1.0515, plus cubic nilpotent failure of w(AB) <= w(A)||B|| (verified via Gau and Wu 2014, Example 4.4 and p. 364)."
   - title: "Inequalities of von Neumann type for small matrices"
     authors:
       - "John A. R. Holbrook"
-    id: "holbrook1992"
+    id: "doi:10.1201/9781003066804-17"
     type: paper
-    location: "Function Spaces, Marcel Dekker, New York (1992), 189-193"
+    location: "https://doi.org/10.1201/9781003066804-17"
     relationship: background
     author_endorsement: n/a
-    note: "Function Spaces (K. Jarosz, ed.), Marcel Dekker (1992), 189-193. Proves w(AB) <= w(A) w(B) <= ||A|| w(B) for all commuting 2x2 matrices (verified via Gau and Wu 2014, Theorem 4.5, p. 363)."
+    note: "Function Spaces (K. Jarosz, ed.). The DOI identifies the CRC Press reissue (2020), 189-194. The original appeared with Marcel Dekker (1992), 189-193. Proves w(AB) <= w(A) w(B) <= ||A|| w(B) for all commuting 2x2 matrices (verified via Gau and Wu 2014, Theorem 4.5, p. 363)."
   - title: "Rango numérico de productos commutativos"
     authors:
       - "D. K. M. Rao"
@@ -172,7 +172,7 @@ sources:
     location: "https://doi.org/10.7153/oam-2025-19-06"
     relationship: background
     author_endorsement: n/a
-    note: "Operators and Matrices 19 (2025), no. 1, 85-100. General commuting operator-radius upper constants without quadratic restriction (open-access PDF checked)."
+    note: "Operators and Matrices 19 (2025), no. 1, 85-100. Theorem 2.1 gives c <= 1.1396023296 for commuting products (open-access PDF checked)."
   - title: "The Exact Commuting Numerical Radius Constant Is sqrt(5)/2"
     authors:
       - "Lluís Eriksson"
@@ -191,7 +191,7 @@ sources:
     location: "https://arxiv.org/abs/2603.03962"
     relationship: background
     author_endorsement: not-contacted
-    note: "arXiv:2603.03962 (2026). General numerical radius and Fong-Holbrook commutator bounds without quadratic-operator commuting-product refutation (abstract checked)."
+    note: "arXiv:2603.03962 (2026). Operator-dependent bounds for numerical radii and generalized commutators (abstract and Corollaries 3.7–3.8 checked)."
 
 status:
   scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Proves all 4 of 4 compared claims (4 of 4 main results, 4 of 4 abstract claims; 10 explicit axiom queries in Verify.lean covering 6 specification definitions and 4 compared theorems) unconditionally in pure-kernel Lean 4."
@@ -214,7 +214,7 @@ automation:
   notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the package without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build and Verify.lean axiom checks on Solution.lean and the library) performed local mechanical proof checking. No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "All 4 of 4 compared theorems (4 of 4 main results, 4 of 4 abstract claims) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and zero unformalized ledger claims. Over C, IsQuadratic A l1 l2 ((A - l1 I)(A - l2 I) = 0) is equivalent to A^2 + aA + bI = 0 (Gau and Wu 2014, p. 353)."
+  divergences: "All 4 of 4 compared theorems (4 of 4 main results, 4 of 4 abstract claims) are proved unconditionally in pure-kernel Lean 4 with zero external hypotheses and zero unformalized ledger claims. Over C, existence of l1 and l2 satisfying IsQuadratic A l1 l2 is equivalent to existence of a and b satisfying A^2 + aA + bI = 0 (Gau and Wu 2014, p. 353)."
 
 review:
   status: agent-reviewed
@@ -244,4 +244,4 @@ alignment:
       lean: "HolbrookQuadraticCounterexample.holbrook_quadratic_fails_for_all_dim_ge_four"
       module: "Challenge"
       status: proved
-      note: "Failure of Holbrook's commuting-product inequality for quadratic A in every finite dimension n >= 4 via direct-sum embedding (witnessA + 20 I_{n-4}, witnessB + 0_{n-4})."
+      note: "Failure of Holbrook's commuting-product inequality for quadratic A in every finite dimension n >= 4 via direct-sum embedding (witnessA ⊕ 20 I_{n-4}, witnessB ⊕ 0_{n-4})."

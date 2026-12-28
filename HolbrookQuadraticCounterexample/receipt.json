@@ -7,7 +7,7 @@
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 38,
+      "line": 39,
       "kind": "nat_truncating_sub",
       "declaration": "HolbrookQuadraticCounterexample.IsQuadratic",
       "snippet": "(A - l₁ • (1 : Matrix (Fin n) (Fin n) ℂ)) *",
@@ -18,7 +18,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 82,
+      "line": 83,
       "kind": "division_operator",
       "declaration": "HolbrookQuadraticCounterexample.holbrook_quadratic_ratio_exceeds",
       "snippet": "(1926 : ℝ) / 1925 * (opNorm A * numRadius B) ≤ numRadius (A * B)",
@@ -66,7 +66,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 72,
+      "line": 73,
       "kind": "division_operator",
       "declaration": "HolbrookQuadraticCounterexample.witness_refutes_holbrook_quadratic",
       "snippet": "(1926 : ℝ) / 7 ≤ numRadius (witnessA * witnessB) ∧",
@@ -114,9 +114,10 @@
     "verify_axiom_queries_count": 10,
     "trusted_definition_surface": [],
     "custom_definition_count": 0,
-    "spec_comparator_checked": 10,
+    "spec_comparator_checked": 16,
     "spec_comparator_theorems_checked": 4,
-    "spec_comparator_definitions_checked": 6,
+    "spec_comparator_definitions_checked": 12,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -444,19 +445,19 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "HolbrookQuadraticCounterexample/Sanity.lean",
   "source_files": 5,
-  "sources_sha256": "532b129436a3365c0f306950f7f55f693fabfeb58636234ec25b8cb4c60da099",
+  "sources_sha256": "1dad30d654e0af4e34b8cece12c66e20c165d32ba9bda2f2c2424b5f535f4d41",
   "per_file_sha256": {
     "HolbrookQuadraticCounterexample.lean": "7518e7eedf66bb9d008a686245bf629c5a9950e9bda3b3b4c4ba32650a51a30c",
-    "HolbrookQuadraticCounterexample/Defs.lean": "4726691ad9500a035b56ef02105ce90de5394b7264407499d00512ede48403b0",
-    "HolbrookQuadraticCounterexample/Main.lean": "549b7301921c56e6f92b8ee81bf0668ddf4590868c6224a3eb87373baf90e710",
-    "HolbrookQuadraticCounterexample/Sanity.lean": "ac6faa251ddadfe1751990863ae699041067fa9c629ebd82fe0706931232c26b",
+    "HolbrookQuadraticCounterexample/Defs.lean": "60b144a48d862bad7f1cf1482869cc80294633bc33ffe340d908ced7ca2cf253",
+    "HolbrookQuadraticCounterexample/Main.lean": "d1bc6c69148bbafb938f42036933686ba43728c5bf455f0c1b6f9c7c54401710",
+    "HolbrookQuadraticCounterexample/Sanity.lean": "c7a81b10e7df3b59561c4a82fe55ec174358a083d33bcf04c943485157251db4",
     "HolbrookQuadraticCounterexample/Verify.lean": "38b428148e43ba4581423c1824c598f3257181f4db407a290c825ef156af25e2"
   },
   "inputs_sha256": {
     "HolbrookQuadraticCounterexample/Verify.lean": "38b428148e43ba4581423c1824c598f3257181f4db407a290c825ef156af25e2",
     "HolbrookQuadraticCounterexample.lean": "7518e7eedf66bb9d008a686245bf629c5a9950e9bda3b3b4c4ba32650a51a30c",
-    "HolbrookQuadraticCounterexample/Defs.lean": "4726691ad9500a035b56ef02105ce90de5394b7264407499d00512ede48403b0",
-    "HolbrookQuadraticCounterexample/Main.lean": "549b7301921c56e6f92b8ee81bf0668ddf4590868c6224a3eb87373baf90e710",
+    "HolbrookQuadraticCounterexample/Defs.lean": "60b144a48d862bad7f1cf1482869cc80294633bc33ffe340d908ced7ca2cf253",
+    "HolbrookQuadraticCounterexample/Main.lean": "d1bc6c69148bbafb938f42036933686ba43728c5bf455f0c1b6f9c7c54401710",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "5a1c91e1b5eaad5a7d4b21e36f599b3622dbdcfccfaba170eab2a3b5a6114953"
   },
@@ -509,31 +510,31 @@
       "unclosed_string": false
     },
     "HolbrookQuadraticCounterexample/Main.lean": {
-      "code_sha256": "6eca5900823f30698f34e289ebb130f1310cffd57365d1080ee2e0481e410f0e",
-      "code_lines": 741,
+      "code_sha256": "c1802c02b6c3e56601c714fc8423522f5ebba893a14df5e6cc4f97f0c798e5aa",
+      "code_lines": 747,
       "doc_slots": [
         [
-          247,
+          253,
           false,
           "decl_doc"
         ],
         [
-          486,
+          492,
           false,
           "decl_doc"
         ],
         [
-          499,
+          505,
           false,
           "decl_doc"
         ],
         [
-          507,
+          513,
           false,
           "decl_doc"
         ],
         [
-          727,
+          733,
           false,
           "decl_doc"
         ]
@@ -543,16 +544,16 @@
       "unclosed_string": false
     },
     "HolbrookQuadraticCounterexample/Sanity.lean": {
-      "code_sha256": "8f0e3b126fa7095cd80336de8980b538b744361a8ba948541f5f4ac6acf45f84",
-      "code_lines": 45,
+      "code_sha256": "b9165f4fc7f8f7a54c379e6874842cf978c1f3ced2fa96fd853b7248677140f4",
+      "code_lines": 44,
       "doc_slots": [
         [
-          6,
+          5,
           false,
           "mod_doc"
         ],
         [
-          36,
+          35,
           false,
           "mod_doc"
         ]

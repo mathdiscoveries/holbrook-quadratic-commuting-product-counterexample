@@ -6,7 +6,6 @@ Authors: Tyler B. Hughes
 module
 
 public import HolbrookQuadraticCounterexample
-import Mathlib.Tactic
 
 @[expose] public section
 

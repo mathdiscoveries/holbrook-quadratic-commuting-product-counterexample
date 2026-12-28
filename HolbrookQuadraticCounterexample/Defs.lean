@@ -33,7 +33,8 @@ noncomputable def opNorm {n : ℕ} (X : Matrix (Fin n) (Fin n) ℂ) : ℝ :=
   sSup {r : ℝ | ∃ x : Fin n → ℂ, IsUnitVec x ∧
     r = Real.sqrt (∑ i, Complex.normSq ((X.mulVec x) i))}
 
-/-- `A` is quadratic: `(A - λ₁ I)(A - λ₂ I) = 0` for some `λ₁, λ₂ ∈ ℂ`. -/
+/-- `(A - λ₁ I)(A - λ₂ I) = 0` for the supplied `λ₁, λ₂ ∈ ℂ`.
+Existence of such a pair means that `A` is quadratic. -/
 def IsQuadratic {n : ℕ} (A : Matrix (Fin n) (Fin n) ℂ) (l₁ l₂ : ℂ) : Prop :=
   (A - l₁ • (1 : Matrix (Fin n) (Fin n) ℂ)) *
     (A - l₂ • (1 : Matrix (Fin n) (Fin n) ℂ)) = 0

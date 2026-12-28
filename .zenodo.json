@@ -82,6 +82,11 @@
       "resource_type": "publication-article"
     },
     {
+      "identifier": "https://doi.org/10.1201/9781003066804-17",
+      "relation": "references",
+      "resource_type": "publication-section"
+    },
+    {
       "identifier": "https://doi.org/10.1216/rmjm/1181071625",
       "relation": "references",
       "resource_type": "publication-article"
