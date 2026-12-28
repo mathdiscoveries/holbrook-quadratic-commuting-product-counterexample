@@ -19,16 +19,12 @@ They need Python 3 and matplotlib, numpy.
 
 `compute.py` looks for the Lean files in a folder `lean`. Before you start it, run `ln -s .. lean` in `paper/`.
 
-A folder that the paper names is here inside `paper/`: `figures/` is `paper/figures/`.
-
-The paper also names files that are not here. Not complete, or not here at all: `figures/`.
-
-These files belong to the edition 2026-12-21-v5 of the paper.
+These files belong to the edition 2026-12-28-v6 of the paper.
 
 ## Checksums
 
 `SHA256SUMS` lists every file here; check with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
-- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `b464b1ca6ca70db69e837051db16bbbd103854fda69d1b380add8a54a1bdbaeb`; of this copy: `61ccf3b17fbdcdaf16c52e506624b98b21293acf3fb79668db5bad029f2bca2a`.
+- `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `8e99d3e278f928d54c60e493dba6428c064e05eb55923fe45a58815ad36dc7e2`; of this copy: `5a950080a6f2e90775d5023dcb24d70d8027af792adbf2306724088631bdb4d0`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `941c61859267edf4387ad4a1dba83687dce4241a965b7f071ce4a191ed51f254`.
-- `receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `6ed4c98af6db0664427e4670d1ef631ee7724a4eecff6aac7a512e547d13d909`; of this copy: `3855edb38821d31d7aa7525c48513ba40e03f3e503b5572763d0d4b18cc09f99`.
+- `receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `56a0c2d3b314d34c419aa86c65bb36f1bd7fd1c218fec994d60768329c1dc550`; of this copy: `3855edb38821d31d7aa7525c48513ba40e03f3e503b5572763d0d4b18cc09f99`.

@@ -16,7 +16,7 @@
       "ok": true
     },
     {
-      "detail": "||A u||^2 / ||u||^2 = 25625/41 = 625",
+      "detail": "For integer U = (4,0,5,0), ||A U||^2 / ||U||^2 = 25625/41 = 625",
       "name": "op_norm_attained",
       "ok": true
     },
@@ -41,12 +41,12 @@
       "ok": true
     },
     {
-      "detail": "e_1^* B e_1 = 7 > 0",
+      "detail": "e_2^* B e_2 = 7 > 0 (paper e_2 is zero-based e_1)",
       "name": "wB_pos_witness",
       "ok": true
     },
     {
-      "detail": "AB x0 = (2893, 1143, 1940, 940)",
+      "detail": "(AB)v = (2893, 1143, 1940, 940) for paper v = (4,6,2,7)",
       "name": "ab_x0_exact",
       "ok": true
     },
@@ -113,7 +113,7 @@
     "Au_norm_sq": {
       "auxiliary": false,
       "key": "Au_norm_sq",
-      "note": "Squared norm ||A u||^2 = 25625 = 625 * 41",
+      "note": "For U = (4,0,5,0), ||A U||^2 = 25625 = 625 * 41",
       "ratio": null,
       "raw": "25625",
       "tex": "25{,}625",
@@ -149,7 +149,7 @@
     "ab_x0_0": {
       "auxiliary": false,
       "key": "ab_x0_0",
-      "note": "Entry 0 of (AB)v",
+      "note": "Entry 1 of (AB)v in paper order",
       "ratio": null,
       "raw": "2893",
       "tex": "2893",
@@ -158,7 +158,7 @@
     "ab_x0_1": {
       "auxiliary": false,
       "key": "ab_x0_1",
-      "note": "Entry 1 of (AB)v",
+      "note": "Entry 2 of (AB)v in paper order",
       "ratio": null,
       "raw": "1143",
       "tex": "1143",
@@ -167,7 +167,7 @@
     "ab_x0_2": {
       "auxiliary": false,
       "key": "ab_x0_2",
-      "note": "Entry 2 of (AB)v",
+      "note": "Entry 3 of (AB)v in paper order",
       "ratio": null,
       "raw": "1940",
       "tex": "1940",
@@ -176,7 +176,7 @@
     "ab_x0_3": {
       "auxiliary": false,
       "key": "ab_x0_3",
-      "note": "Entry 3 of (AB)v",
+      "note": "Entry 4 of (AB)v in paper order",
       "ratio": null,
       "raw": "940",
       "tex": "940",
@@ -185,7 +185,7 @@
     "ando_d0": {
       "auxiliary": false,
       "key": "ando_d0",
-      "note": "Exact rational Ando pivot D_0",
+      "note": "Exact rational Ando pivot D_1 (zero-based D_0)",
       "ratio": null,
       "raw": "37/2",
       "tex": "37/2",
@@ -194,7 +194,7 @@
     "ando_d0_dec": {
       "auxiliary": true,
       "key": "ando_d0_dec",
-      "note": "Decimal Ando pivot D_0",
+      "note": "Decimal Ando pivot D_1 (zero-based D_0)",
       "ratio": null,
       "raw": "18.500000",
       "tex": "18.500000",
@@ -203,7 +203,7 @@
     "ando_d1": {
       "auxiliary": false,
       "key": "ando_d1",
-      "note": "Exact rational Ando pivot D_1",
+      "note": "Exact rational Ando pivot D_2 (zero-based D_1)",
       "ratio": null,
       "raw": "215/74",
       "tex": "215/74",
@@ -212,7 +212,7 @@
     "ando_d1_dec": {
       "auxiliary": true,
       "key": "ando_d1_dec",
-      "note": "Decimal Ando pivot D_1",
+      "note": "Decimal Ando pivot D_2 (zero-based D_1)",
       "ratio": null,
       "raw": "2.905405",
       "tex": "2.905405",
@@ -221,7 +221,7 @@
     "ando_d2": {
       "auxiliary": false,
       "key": "ando_d2",
-      "note": "Exact rational Ando pivot D_2",
+      "note": "Exact rational Ando pivot D_3 (zero-based D_2)",
       "ratio": null,
       "raw": "6987/430",
       "tex": "6987/430",
@@ -230,7 +230,7 @@
     "ando_d2_dec": {
       "auxiliary": true,
       "key": "ando_d2_dec",
-      "note": "Decimal Ando pivot D_2",
+      "note": "Decimal Ando pivot D_3 (zero-based D_2)",
       "ratio": null,
       "raw": "16.248837",
       "tex": "16.248837",
@@ -239,7 +239,7 @@
     "ando_d3": {
       "auxiliary": false,
       "key": "ando_d3",
-      "note": "Exact rational Ando pivot D_3",
+      "note": "Exact rational Ando pivot D_4 (zero-based D_3)",
       "ratio": null,
       "raw": "14234/6987",
       "tex": "14234/6987",
@@ -248,7 +248,7 @@
     "ando_d3_dec": {
       "auxiliary": true,
       "key": "ando_d3_dec",
-      "note": "Decimal Ando pivot D_3",
+      "note": "Decimal Ando pivot D_4 (zero-based D_3)",
       "ratio": null,
       "raw": "2.037212",
       "tex": "2.037212",
@@ -257,7 +257,7 @@
     "ando_d4": {
       "auxiliary": false,
       "key": "ando_d4",
-      "note": "Exact rational Ando pivot D_4",
+      "note": "Exact rational Ando pivot D_5 (zero-based D_4)",
       "ratio": null,
       "raw": "37459/14234",
       "tex": "37459/14234",
@@ -266,7 +266,7 @@
     "ando_d4_dec": {
       "auxiliary": true,
       "key": "ando_d4_dec",
-      "note": "Decimal Ando pivot D_4",
+      "note": "Decimal Ando pivot D_5 (zero-based D_4)",
       "ratio": null,
       "raw": "2.631657",
       "tex": "2.631657",
@@ -275,7 +275,7 @@
     "ando_d5": {
       "auxiliary": false,
       "key": "ando_d5",
-      "note": "Exact rational Ando pivot D_5",
+      "note": "Exact rational Ando pivot D_6 (zero-based D_5)",
       "ratio": null,
       "raw": "29967/37459",
       "tex": "29967/37459",
@@ -284,7 +284,7 @@
     "ando_d5_dec": {
       "auxiliary": true,
       "key": "ando_d5_dec",
-      "note": "Decimal Ando pivot D_5",
+      "note": "Decimal Ando pivot D_6 (zero-based D_5)",
       "ratio": null,
       "raw": "0.799995",
       "tex": "0.799995",
@@ -293,7 +293,7 @@
     "ando_d6": {
       "auxiliary": false,
       "key": "ando_d6",
-      "note": "Exact rational Ando pivot D_6",
+      "note": "Exact rational Ando pivot D_7 (zero-based D_6)",
       "ratio": null,
       "raw": "62423/39956",
       "tex": "62423/39956",
@@ -302,7 +302,7 @@
     "ando_d6_dec": {
       "auxiliary": true,
       "key": "ando_d6_dec",
-      "note": "Decimal Ando pivot D_6",
+      "note": "Decimal Ando pivot D_7 (zero-based D_6)",
       "ratio": null,
       "raw": "1.562294",
       "tex": "1.562294",
@@ -311,7 +311,7 @@
     "ando_d7": {
       "auxiliary": false,
       "key": "ando_d7",
-      "note": "Exact rational Ando pivot D_7",
+      "note": "Exact rational Ando pivot D_8 (zero-based D_7)",
       "ratio": null,
       "raw": "7014/62423",
       "tex": "7014/62423",
@@ -320,7 +320,7 @@
     "ando_d7_dec": {
       "auxiliary": true,
       "key": "ando_d7_dec",
-      "note": "Decimal Ando pivot D_7",
+      "note": "Decimal Ando pivot D_8 (zero-based D_7)",
       "ratio": null,
       "raw": "0.112362",
       "tex": "0.112362",
@@ -347,7 +347,7 @@
     "ando_min_pivot_dec": {
       "auxiliary": true,
       "key": "ando_min_pivot_dec",
-      "note": "Smallest Ando pivot D_7 = 7014/62423",
+      "note": "Smallest Ando pivot D_8 = 7014/62423 (zero-based D_7)",
       "ratio": null,
       "raw": "0.112362",
       "tex": "0.112362",
@@ -419,7 +419,7 @@
     "num_radius_B_lower_int": {
       "auxiliary": false,
       "key": "num_radius_B_lower_int",
-      "note": "Exact lower bound w(B) >= e_1^* B e_1 = 7 > 0",
+      "note": "Exact lower bound w(B) >= e_2^* B e_2 = 7 > 0 (paper e_2 is zero-based e_1)",
       "ratio": null,
       "raw": "7",
       "tex": "7",
@@ -509,7 +509,7 @@
     "u_norm_sq": {
       "auxiliary": false,
       "key": "u_norm_sq",
-      "note": "Squared norm of attainment vector u = (4, 0, 5, 0)",
+      "note": "Squared norm of U = (4, 0, 5, 0), with paper u = U/sqrt(41)",
       "ratio": null,
       "raw": "41",
       "tex": "41",
@@ -563,7 +563,7 @@
     "x0_norm_sq": {
       "auxiliary": false,
       "key": "x0_norm_sq",
-      "note": "Squared Euclidean norm of integer test vector (4,6,2,7)",
+      "note": "Squared norm of v = (4,6,2,7), with paper x_0 = v/sqrt(105)",
       "ratio": null,
       "raw": "105",
       "tex": "105",
@@ -572,7 +572,7 @@
     "x0_quad_num": {
       "auxiliary": false,
       "key": "x0_quad_num",
-      "note": "Exact numerator x0^T (AB) x0 = 28890",
+      "note": "Exact numerator v^T (AB) v = 28890 for v = (4,6,2,7)",
       "ratio": null,
       "raw": "28890",
       "tex": "28{,}890",

@@ -181,6 +181,7 @@ def main() -> None:
     ]
     e.check('op_norm_sos_exact', diff_625 == KtK, '625 I - A^T A = K^T K')
 
+    # Local u is the integer numerator of the paper's unit vector u.
     u = [Fraction(4), Fraction(0), Fraction(5), Fraction(0)]
     u_norm_sq = sum((v * v for v in u), Fraction(0))
     Au = matvec_q(A, u)
@@ -190,7 +191,7 @@ def main() -> None:
     e.check(
         'op_norm_attained',
         u_norm_sq == 41 and Au_norm_sq == 25625 and op_norm_A * op_norm_A == int(op_norm_sq_A),
-        '||A u||^2 / ||u||^2 = 25625/41 = 625',
+        'For integer U = (4,0,5,0), ||A U||^2 / ||U||^2 = 25625/41 = 625',
     )
 
     v_min = [Fraction(5), Fraction(0), Fraction(-4), Fraction(0)]
@@ -253,17 +254,17 @@ def main() -> None:
     ]
     e.check('ando_M_eq_LDLt', M == LDLt, 'exact 8x8 rational M = L D L^T')
 
-    # Verify positive lower bound w(B) >= e_1^T B e_1 = 7 > 0
-    e.check('wB_pos_witness', B[1][1] == 7, 'e_1^* B e_1 = 7 > 0')
+    # Verify positive lower bound w(B) >= B[1][1] = 7 (zero-based e_1 is paper e_2).
+    e.check('wB_pos_witness', B[1][1] == 7, 'e_2^* B e_2 = 7 > 0 (paper e_2 is zero-based e_1)')
 
-    # 5. Exact Rayleigh quotient witness x0 = (4, 6, 2, 7)/sqrt(105)
+    # 5. Local x0 is paper v = (4,6,2,7). Paper x_0 = v/sqrt(105).
     x0 = [Fraction(4), Fraction(6), Fraction(2), Fraction(7)]
     x0_norm_sq = sum((v * v for v in x0), Fraction(0))
     ABx0 = matvec_q(AB, x0)
     e.check(
         'ab_x0_exact',
         ABx0 == [Fraction(2893), Fraction(1143), Fraction(1940), Fraction(940)],
-        'AB x0 = (2893, 1143, 1940, 940)',
+        '(AB)v = (2893, 1143, 1940, 940) for paper v = (4,6,2,7)',
     )
     quad_num = sum((x0[i] * ABx0[i] for i in range(4)), Fraction(0))
     quad_val = quad_num / x0_norm_sq
@@ -390,16 +391,16 @@ def main() -> None:
     e.emit('op_norm_A_sq', int(op_norm_sq_A), note='Squared operator norm ||A||^2 = 625')
     e.emit('min_sv_A', min_sv_A, note='Smaller singular value of A (multiplicity 2)')
     e.emit('min_sv_A_sq', int(min_sv_sq_A), note='Squared smaller singular value of A = 256')
-    e.emit('u_norm_sq', int(u_norm_sq), note='Squared norm of attainment vector u = (4, 0, 5, 0)')
-    e.emit('Au_norm_sq', int(Au_norm_sq), note='Squared norm ||A u||^2 = 25625 = 625 * 41')
+    e.emit('u_norm_sq', int(u_norm_sq), note='Squared norm of U = (4, 0, 5, 0), with paper u = U/sqrt(41)')
+    e.emit('Au_norm_sq', int(Au_norm_sq), note='For U = (4,0,5,0), ||A U||^2 = 25625 = 625 * 41')
     e.emit('wA_exact', f'{float(wA_exact):.1f}', note='Exact numerical radius w(A) = 20 + 9/2 = 49/2')
     e.emit('num_radius_B_upper', r_ando, note='Certified Ando-dilation upper bound w(B) <= 11')
-    e.emit('num_radius_B_lower_int', wB_lower_int, note='Exact lower bound w(B) >= e_1^* B e_1 = 7 > 0')
+    e.emit('num_radius_B_lower_int', wB_lower_int, note='Exact lower bound w(B) >= e_2^* B e_2 = 7 > 0 (paper e_2 is zero-based e_1)')
     e.emit('prod_upper', prod_upper_val, note='Certified upper bound ||A|| * 11 = 25 * 11 = 275')
-    e.emit('x0_norm_sq', int(x0_norm_sq), note='Squared Euclidean norm of integer test vector (4,6,2,7)')
-    e.emit('x0_quad_num', int(quad_num), note='Exact numerator x0^T (AB) x0 = 28890')
+    e.emit('x0_norm_sq', int(x0_norm_sq), note='Squared norm of v = (4,6,2,7), with paper x_0 = v/sqrt(105)')
+    e.emit('x0_quad_num', int(quad_num), note='Exact numerator v^T (AB) v = 28890 for v = (4,6,2,7)')
     for idx_v, comp_v in enumerate(ABx0):
-        e.emit(f'ab_x0_{idx_v}', int(comp_v), note=f'Entry {idx_v} of (AB)v')
+        e.emit(f'ab_x0_{idx_v}', int(comp_v), note=f'Entry {idx_v + 1} of (AB)v in paper order')
     e.emit('ab_lower_num', quad_val.numerator, note='Reduced numerator of w(AB) >= 1926/7')
     e.emit('ab_lower_den', quad_val.denominator, note='Reduced denominator of w(AB) >= 1926/7')
     e.emit('ab_lower_dec', f'{float(quad_val):.6f}', note='Decimal value of 1926/7')
@@ -412,9 +413,9 @@ def main() -> None:
     e.emit('true_ratio_num', f'{true_ratio_num:.6f}', note='Numerical ratio w(AB)/(||A|| w(B))', auxiliary=True)
     e.emit('gau_wu_rhs_num', f'{gau_wu_rhs_num:.4f}', note='Numerical value of w(A)||B||', auxiliary=True)
     for k_idx, piv in enumerate(D):
-        e.emit(f'ando_d{k_idx}', f'{piv.numerator}/{piv.denominator}', note=f'Exact rational Ando pivot D_{k_idx}')
-        e.emit(f'ando_d{k_idx}_dec', f'{float(piv):.6f}', note=f'Decimal Ando pivot D_{k_idx}', auxiliary=True)
-    e.emit('ando_min_pivot_dec', f'{float(min(D)):.6f}', note='Smallest Ando pivot D_7 = 7014/62423', auxiliary=True)
+        e.emit(f'ando_d{k_idx}', f'{piv.numerator}/{piv.denominator}', note=f'Exact rational Ando pivot D_{k_idx + 1} (zero-based D_{k_idx})')
+        e.emit(f'ando_d{k_idx}_dec', f'{float(piv):.6f}', note=f'Decimal Ando pivot D_{k_idx + 1} (zero-based D_{k_idx})', auxiliary=True)
+    e.emit('ando_min_pivot_dec', f'{float(min(D)):.6f}', note='Smallest Ando pivot D_8 = 7014/62423 (zero-based D_7)', auxiliary=True)
     ando_gap_pct = 100.0 * (float(r_ando) - wB_num) / wB_num
     e.emit('ando_gap_pct', f'{ando_gap_pct:.2f}', note='Percentage gap (11 - w(B))/w(B)', auxiliary=True)
 
