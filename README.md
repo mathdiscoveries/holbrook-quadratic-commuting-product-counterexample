@@ -1,4 +1,4 @@
-# HolbrookQuadraticCounterexample
+# Counterexample to Holbrook's commuting-product inequality for quadratic operators
 
 Standalone pure-kernel Lean 4 + Mathlib formalization refuting the open question of Hwa-Long Gau and Pei Yuan Wu (*Excursions in Numerical Ranges*, *Bull. Inst. Math. Acad. Sin. (N.S.)* **9** (2014), No. 3, Section 4, p. 364): whether the commuting-product numerical radius inequality
 
@@ -59,4 +59,4 @@ lake build HolbrookQuadraticCounterexample Challenge Solution \
 
 Apache 2.0 (see `LICENSE`).
 
-Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` lists shipped files whose bytes differ from those digests: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones. Where there is a folder `paper/`, its own `README.md` names the files there that are copies.

@@ -1,6 +1,6 @@
 {
   "upload_type": "software",
-  "title": "Counterexample to Holbrook's Commuting-Product Inequality for Quadratic Operators",
+  "title": "Counterexample to Holbrook's commuting-product inequality for quadratic operators",
   "creators": [
     {
       "name": "Hughes, Tyler B.",
@@ -98,6 +98,11 @@
     },
     {
       "identifier": "https://doi.org/10.1016/j.laa.2007.11.017",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://acta.bibl.u-szeged.hu/14381/1/math_034_011-015.pdf",
       "relation": "references",
       "resource_type": "publication-article"
     }

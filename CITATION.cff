@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
 type: software
-title: "Counterexample to Holbrook's Commuting-Product Inequality for Quadratic Operators"
+title: "Counterexample to Holbrook's commuting-product inequality for quadratic operators"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."

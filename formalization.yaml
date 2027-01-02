@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Counterexample to Holbrook's Commuting-Product Inequality for Quadratic Operators"
+  name: "Counterexample to Holbrook's commuting-product inequality for quadratic operators"
   description: >-
     This Lean 4 + Mathlib formalization proves 4 theorems unconditionally in pure
     kernel refuting the open question of H.-L. Gau and P. Y. Wu (Bull. Inst. Math.
@@ -26,7 +26,7 @@ classification:
   msc2020: ["47A12", "15A60", "47A30"]
 
 sources:
-  - title: "Counterexample to Holbrook's Commuting-Product Inequality for Quadratic Operators"
+  - title: "Counterexample to Holbrook's commuting-product inequality for quadratic operators"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25230326"
@@ -194,7 +194,7 @@ sources:
     note: "arXiv:2603.03962 (2026). Operator-dependent bounds for numerical radii and generalized commutators (abstract and Corollaries 3.7–3.8 checked)."
 
 status:
-  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Proves all 4 of 4 compared claims (4 of 4 main results, 4 of 4 abstract claims; 10 explicit axiom queries in Verify.lean covering 6 specification definitions and 4 compared theorems) unconditionally in pure-kernel Lean 4."
+  scope: "Lean 4 + Mathlib formalization (zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean intentionally holds the 4 Palomar Comparator specification sorry placeholders). Proves all 4 of 4 compared claims (4 of 4 main results, 4 of 4 abstract claims; 10 explicit axiom queries in Verify.lean covering 6 specification definitions and 4 compared theorems) unconditionally in pure-kernel Lean 4. HolbrookQuadraticCounterexample/Verify.lean lists the axioms of 10 declarations; 14 theorems in HolbrookQuadraticCounterexample/Sanity.lean are tests outside that list."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
